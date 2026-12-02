@@ -8,5 +8,6 @@ services:
     env_file: .env
     volumes:
       - ./month01/samples:/app/samples:ro
+      - ./month01/practice:/app/practice
 
   # month02 以降は、その月に追加する。

@@ -67,6 +67,7 @@
 
 ## リポジトリの決まり
 - `monthXX/` に各月の README・コード・`Dockerfile` を置く。
+- 教材を追いながら書く練習コードは `monthXX/practice/<教材名>/` に置き、成果物と分ける。
 - 新しい月を始めたら、ルートの `compose.yaml` にサービス `monthXX` を足す。
   `docker compose run --rm monthXX` で単体で動くようにする。
 - 月が終わったら、ルート README の進み具合の表と「身につけたこと」を更新する。

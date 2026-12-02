@@ -37,6 +37,7 @@ docker compose run --rm month01 python summarize.py samples/sample.txt
 | `Dockerfile` | 実行環境 |
 | `requirements.txt` | 使うライブラリ |
 | `samples/` | 架空のサンプル文書 |
+| `practice/` | 教材を追いながら書いた練習コード |
 
 ## 学んだこと
 <!-- 月末に3〜5行でまとめる -->
