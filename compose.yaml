@@ -1,0 +1,12 @@
+# 月ごとの成果物をサービスとしてまとめる。
+# 使い方: docker compose run --rm month01
+# APIキーは .env から env_file で渡す（イメージには入れない）。
+
+services:
+  month01:
+    build: ./month01
+    env_file: .env
+    volumes:
+      - ./month01/samples:/app/samples:ro
+
+  # month02 以降は、その月に追加する。

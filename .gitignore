@@ -1,0 +1,25 @@
+# 秘密情報（APIキー）は絶対にコミットしない
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+
+# Node.js（TypeScript の月で使う場合）
+node_modules/
+dist/
+
+# OS / エディタ
+.DS_Store
+.idea/
+.vscode/
+
+# 実行結果の出力
+output/
+*.log
