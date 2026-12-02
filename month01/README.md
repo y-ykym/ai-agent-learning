@@ -33,7 +33,7 @@ docker compose run --rm month01 python summarize.py samples/sample.txt
 ## ファイル
 | ファイル | 役割 |
 |---|---|
-| `summarize.py` | 要約プログラム本体（いまは動作確認用のひな形） |
+| `summarize.py` | 要約プログラム本体（空のひな形。TODO を自分で埋める） |
 | `Dockerfile` | 実行環境 |
 | `requirements.txt` | 使うライブラリ |
 | `samples/` | 架空のサンプル文書 |
