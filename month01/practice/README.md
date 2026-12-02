@@ -17,5 +17,4 @@ docker compose run --rm month01 python practice/building-with-api/ファイル�
 
 ## 決まり
 - 教材のコードを丸写しせず、自分で打って、自分の言葉でコメントを書く。
-- 各フォルダの README には、ファイルごとの中身だけを書く。
 - 試したこと・わかったことは学習メモ `notes/YYYY-MM-DD.md` に書く。
