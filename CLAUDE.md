@@ -72,5 +72,3 @@
 - 新しい月を始めたら、ルートの `compose.yaml` にサービス `monthXX` を足す。
   `docker compose run --rm monthXX` で単体で動くようにする。
 - 月が終わったら、ルート README の進み具合の表と「身につけたこと」を更新する。
-- 学習メモは `notes/YYYY-MM-DD.md`（`notes/TEMPLATE.md` をコピー）。
-  試したこと・わかったことは、練習コードの分もすべてここに書く。

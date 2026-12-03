@@ -44,7 +44,6 @@ docker compose run --rm month01
 ```
 .
 ├── month01/ 〜 month06/   各月のテーマ・教材・成果物
-├── notes/                 日付ごとの学習メモ
 ├── compose.yaml           月ごとの実行環境（Docker）
 └── .env.example           APIキーの書き方の見本
 ```
