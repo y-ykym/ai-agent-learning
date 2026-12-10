@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="680" viewBox="0 -105 680 680" font-family="Hiragino Sans, Hiragino Kaku Gothic ProN, sans-serif">
+<rect y="-105" width="680" height="680" fill="#FFFFFF"/>
+<rect x="60" y="20" width="420" height="420" rx="16" fill="none" stroke="#5F5E5A" stroke-width="1.2" stroke-dasharray="6 4"/>
+<text x="80" y="50" font-size="15" font-weight="600" fill="#2C2C2A">コンテキストウィンドウ（上限）</text>
+<g font-size="14">
+<rect x="80" y="70" width="380" height="40" rx="6" fill="#EEEDFE" stroke="#534AB7" stroke-width="0.6"/>
+<text x="96" y="95" font-weight="600" fill="#3C3489">システムプロンプト</text>
+<text x="270" y="95" font-size="12" fill="#534AB7">AIへの指示文</text>
+<rect x="80" y="118" width="380" height="40" rx="6" fill="#EEEDFE" stroke="#534AB7" stroke-width="0.6"/>
+<text x="96" y="143" font-weight="600" fill="#3C3489">ツールの説明</text>
+<text x="270" y="143" font-size="12" fill="#534AB7">MCPのツールも含む</text>
+<rect x="80" y="166" width="380" height="40" rx="6" fill="#EEEDFE" stroke="#534AB7" stroke-width="0.6"/>
+<text x="96" y="191" font-weight="600" fill="#3C3489">自動で足される指示</text>
+<text x="270" y="191" font-size="12" fill="#534AB7">APIが裏で追加</text>
+<rect x="80" y="214" width="380" height="40" rx="6" fill="#EEEDFE" stroke="#534AB7" stroke-width="0.6"/>
+<text x="96" y="239" font-weight="600" fill="#3C3489">会話の履歴</text>
+<text x="270" y="239" font-size="12" fill="#534AB7">tool_use・tool_result・思考</text>
+<rect x="80" y="262" width="380" height="40" rx="6" fill="#EEEDFE" stroke="#534AB7" stroke-width="0.6"/>
+<text x="96" y="287" font-weight="600" fill="#3C3489">新しい質問</text>
+<text x="270" y="287" font-size="12" fill="#534AB7">今回送るメッセージ</text>
+<rect x="80" y="322" width="380" height="40" rx="6" fill="#E1F5EE" stroke="#0F6E56" stroke-width="0.6"/>
+<text x="96" y="347" font-weight="600" fill="#085041">これから書く返事</text>
+<text x="270" y="347" font-size="12" fill="#0F6E56">思考ブロックも含む</text>
+<rect x="80" y="374" width="380" height="48" rx="6" fill="none" stroke="#888780" stroke-width="0.8" stroke-dasharray="4 4"/>
+<text x="270" y="402" font-size="12" text-anchor="middle" fill="#5F5E5A">空き（ここが尽きると失敗）</text>
+</g>
+<path d="M492 70 L500 70 L500 302 L492 302" fill="none" stroke="#7F77DD" stroke-width="1.2"/>
+<text x="512" y="176" font-size="14" font-weight="600" fill="#2C2C2A">入力トークン</text>
+<text x="512" y="196" font-size="12" fill="#5F5E5A">AIが読む分</text>
+<text x="512" y="214" font-size="12" fill="#5F5E5A">毎回すべて読み直す</text>
+<path d="M492 322 L500 322 L500 362 L492 362" fill="none" stroke="#1D9E75" stroke-width="1.2"/>
+<text x="512" y="338" font-size="14" font-weight="600" fill="#2C2C2A">出力トークン</text>
+<text x="512" y="356" font-size="12" fill="#5F5E5A">AIが書く分</text>
+</svg>
