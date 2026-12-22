@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 680 540" role="img" lang="ja-JP">
+<title>ストリームイベントの順番</title>
+<desc>Claude から MessageStart、ContentBlockStart、3つの ContentBlockDelta、ContentBlockStop、MessageDelta、MessageStop の順にイベントが届く。生成された中身は ContentBlockDelta に入っている。</desc>
+<style>
+text { font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", "Hiragino Sans", sans-serif; dominant-baseline: central; text-anchor: middle; }
+.th { font-size: 14px; font-weight: 500; fill: #2C2C2A; }
+.ts { font-size: 12px; fill: #5F5E5A; }
+</style>
+<rect width="680" height="540" rx="16" fill="#F9F9F9"/>
+<rect x="580" y="20" width="80" height="36" rx="8" fill="#EFEFEF" stroke="#5E5E5E" stroke-width="0.5"/><text class="th" x="620" y="38">Claude</text>
+<line x1="620" y1="56" x2="620" y2="520" stroke="#888780" stroke-dasharray="4 3"/>
+<line x1="618" y1="116" x2="172" y2="116" stroke="#888780"/>
+<rect x="190" y="72" width="170" height="44" fill="#FAEEDA" stroke="#854F0B" stroke-width="0.5"/><text class="th" x="275" y="94" style="fill:#633806">MessageStart</text>
+<rect x="360" y="72" width="200" height="44" fill="#FFFFFF" stroke="#B4B2A9" stroke-width="0.5"/>
+<text class="ts" x="460" y="94">新しいメッセージの送信を開始</text>
+<line x1="618" y1="172" x2="172" y2="172" stroke="#888780"/>
+<rect x="190" y="128" width="170" height="44" fill="#FAEEDA" stroke="#854F0B" stroke-width="0.5"/><text class="th" x="275" y="150" style="fill:#633806">ContentBlockStart</text>
+<rect x="360" y="128" width="200" height="44" fill="#FFFFFF" stroke="#B4B2A9" stroke-width="0.5"/>
+<text class="ts" x="460" y="142">新しいブロックの開始</text>
+<text class="ts" x="460" y="159">（文章、ツール使用など）</text>
+<line x1="618" y1="228" x2="172" y2="228" stroke="#888780"/>
+<rect x="190" y="184" width="170" height="44" fill="#FAECE7" stroke="#993C1D" stroke-width="0.5"/><text class="th" x="275" y="206" style="fill:#712B13">ContentBlockDelta</text>
+<rect x="360" y="184" width="200" height="44" fill="#FFFFFF" stroke="#B4B2A9" stroke-width="0.5"/>
+<text class="ts" x="460" y="198">直前に始まったブロックの</text>
+<text class="ts" x="460" y="215">中身のかけら</text>
+<line x1="618" y1="284" x2="172" y2="284" stroke="#888780"/>
+<rect x="190" y="240" width="170" height="44" fill="#FAECE7" stroke="#993C1D" stroke-width="0.5"/><text class="th" x="275" y="262" style="fill:#712B13">ContentBlockDelta</text>
+<rect x="360" y="240" width="200" height="44" fill="#FFFFFF" stroke="#B4B2A9" stroke-width="0.5"/>
+<text class="ts" x="460" y="254">直前に始まったブロックの</text>
+<text class="ts" x="460" y="271">中身のかけら</text>
+<line x1="618" y1="340" x2="172" y2="340" stroke="#888780"/>
+<rect x="190" y="296" width="170" height="44" fill="#FAECE7" stroke="#993C1D" stroke-width="0.5"/><text class="th" x="275" y="318" style="fill:#712B13">ContentBlockDelta</text>
+<rect x="360" y="296" width="200" height="44" fill="#FFFFFF" stroke="#B4B2A9" stroke-width="0.5"/>
+<text class="ts" x="460" y="310">直前に始まったブロックの</text>
+<text class="ts" x="460" y="327">中身のかけら</text>
+<line x1="618" y1="396" x2="172" y2="396" stroke="#888780"/>
+<rect x="190" y="352" width="170" height="44" fill="#EFEFEF" stroke="#5E5E5E" stroke-width="0.5"/><text class="th" x="275" y="374" style="fill:#444444">ContentBlockStop</text>
+<rect x="360" y="352" width="200" height="44" fill="#FFFFFF" stroke="#B4B2A9" stroke-width="0.5"/>
+<text class="ts" x="460" y="374">今のブロックが完了</text>
+<line x1="618" y1="452" x2="172" y2="452" stroke="#888780"/>
+<rect x="190" y="408" width="170" height="44" fill="#EFEFEF" stroke="#5E5E5E" stroke-width="0.5"/><text class="th" x="275" y="430" style="fill:#444444">MessageDelta</text>
+<rect x="360" y="408" width="200" height="44" fill="#FFFFFF" stroke="#B4B2A9" stroke-width="0.5"/>
+<text class="ts" x="460" y="422">止まった理由と</text>
+<text class="ts" x="460" y="439">出力トークン数</text>
+<line x1="618" y1="508" x2="172" y2="508" stroke="#888780"/>
+<rect x="190" y="464" width="170" height="44" fill="#EFEFEF" stroke="#5E5E5E" stroke-width="0.5"/><text class="th" x="275" y="486" style="fill:#444444">MessageStop</text>
+<rect x="360" y="464" width="200" height="44" fill="#FFFFFF" stroke="#B4B2A9" stroke-width="0.5"/>
+<text class="ts" x="460" y="486">今のメッセージの情報は以上</text>
+<text class="th" x="78" y="252">実際に生成された</text><text class="th" x="78" y="274">中身が入っている</text>
+<path d="M170 184 Q158 184 158 196 L158 250 Q158 262 146 262 Q158 262 158 274 L158 328 Q158 340 170 340" fill="none" stroke="#2C2C2A" stroke-width="1.5"/>
+</svg>
